@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Flame, Calendar, Trophy, Star, Languages, ChevronDown, X } from 'lucide-react';
+import { Flame, Calendar, Trophy, Star, Languages, ChevronDown, X, Coffee } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Analytics } from '@vercel/analytics/react';
 
@@ -14,6 +14,8 @@ const getCalendarDaysDiff = (startDate, endDate) => {
 
 export default function App() {
   const { t, i18n } = useTranslation();
+  // The support button stays hidden until a donation link is configured
+  const donationUrl = import.meta.env.VITE_DONATION_URL;
   const [streak, setStreak] = useState('');
   const [milestones, setMilestones] = useState([]);
   const [error, setError] = useState('');
@@ -715,6 +717,20 @@ export default function App() {
           )}
         </div>
       </main>
+
+      {donationUrl && (
+        <div className="mt-10 flex justify-center px-4">
+          <a
+            href={donationUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white border-2 border-b-4 border-gray-200 rounded-2xl px-5 py-3 font-bold text-gray-600 hover:bg-gray-50 transition-colors"
+          >
+            <Coffee className="w-5 h-5 text-yellow-600" />
+            {t('support.button')}
+          </a>
+        </div>
+      )}
 
       {!streak && (
         <footer className="mt-12 text-center text-gray-400 text-xs font-bold uppercase tracking-widest pb-8">

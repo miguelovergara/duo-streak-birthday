@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { render, screen, fireEvent, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from '../App';
+import i18n from '../i18n.js';
 
 // Mock @vercel/analytics to avoid ESM issues in test environment
 vi.mock('@vercel/analytics/react', () => ({ Analytics: () => null }));
@@ -249,5 +250,29 @@ describe('Calendar dropdown', () => {
     await user.click(await screen.findByText('Google Calendar'));
     expect(openMock).toHaveBeenCalledOnce();
     expect(openMock.mock.calls[0][0]).toMatch(/google\.com\/calendar/);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Support (donation) button
+// ---------------------------------------------------------------------------
+
+describe('Support button', () => {
+  beforeEach(() => i18n.changeLanguage('en'));
+
+  it('is hidden when no donation link is configured', () => {
+    vi.stubEnv('VITE_DONATION_URL', '');
+    render(<App />);
+    expect(screen.queryByRole('link', { name: /buy me a coffee/i })).not.toBeInTheDocument();
+    vi.unstubAllEnvs();
+  });
+
+  it('links to the configured donation page, also with a streak entered', async () => {
+    vi.stubEnv('VITE_DONATION_URL', 'https://example.com/donate');
+    const user = userEvent.setup();
+    render(<App />);
+    await user.type(screen.getByRole('textbox'), '100');
+    expect(screen.getByRole('link', { name: /buy me a coffee/i })).toHaveAttribute('href', 'https://example.com/donate');
+    vi.unstubAllEnvs();
   });
 });

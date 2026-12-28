@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miguelovergara.github.io/duo-streak-birthday/sitemap.xml
+Sitemap: https://duo-streak-birthday.vercel.app/sitemap.xml
