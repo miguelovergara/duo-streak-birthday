@@ -59,6 +59,9 @@ const resources = {
         bullet1: "Predict milestones: Know exactly when you'll reach your next big goal.",
         bullet2: "Visualize your progress: Understand your consistency through a clean and optimized interface."
       },
+      support: {
+        button: "Buy me a coffee"
+      },
       footer: {
         made_by: "Made by"
       }
@@ -119,6 +122,9 @@ const resources = {
         text3: "Al ingresar tus días de racha, nuestra herramienta analiza tus estadísticas para que puedas:",
         bullet1: "Predecir hitos: Sabe exactamente cuándo alcanzarás tu próximo gran objetivo.",
         bullet2: "Visualizar tu progreso: Comprende tu consistencia a través de una interfaz limpia y optimizada."
+      },
+      support: {
+        button: "Invítame un café"
       },
       footer: {
         made_by: "Hecho por"
@@ -181,6 +187,9 @@ const resources = {
         bullet1: "Prever marcos: Saiba exatamente quando você alcançará sua próxima grande meta.",
         bullet2: "Visualizar seu progresso: Entenda sua consistência por meio de uma interface limpa e otimizada."
       },
+      support: {
+        button: "Me pague um café"
+      },
       footer: {
         made_by: "Feito por"
       }
@@ -241,6 +250,9 @@ const resources = {
         text3: "En saisissant vos jours de série, notre outil analyse vos statistiques afin que vous puissiez :",
         bullet1: "Prédire les jalons : sachez exactement quand vous atteindrez votre prochain grand objectif.",
         bullet2: "Visualisez vos progrès : comprenez votre régularité grâce à une interface propre et optimisée."
+      },
+      support: {
+        button: "Offrez-moi un café"
       },
       footer: {
         made_by: "Fait par"
@@ -303,6 +315,9 @@ const resources = {
         bullet1: "Prevedere i traguardi: sappi esattamente quando raggiungerai il tuo prossimo grande obiettivo.",
         bullet2: "Visualizzare i tuoi progressi: comprendi la tua costanza attraverso un'interfaccia pulita e ottimizzata."
       },
+      support: {
+        button: "Offrimi un caffè"
+      },
       footer: {
         made_by: "Fatto da"
       }
@@ -363,6 +378,9 @@ const resources = {
         text3: "Durch Eingabe deiner Streak-Tage analysiert unser Tool deine Statistiken, sodass du:",
         bullet1: "Meilensteine vorhersagen kannst: Erfahre genau, wann du dein nächstes großes Ziel erreichst.",
         bullet2: "Deinen Fortschritt visualisieren kannst: Verstehe deine Beständigkeit durch eine saubere und optimierte Benutzeroberfläche."
+      },
+      support: {
+        button: "Spendier mir einen Kaffee"
       },
       footer: {
         made_by: "Erstellt von"
