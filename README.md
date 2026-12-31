@@ -1,5 +1,7 @@
 # Duo Streak Birthday 🦉🔥
 
+[![Estado del despliegue](https://img.shields.io/github/deployments/miguelovergara/duo-streak-birthday/Production?label=vercel&logo=vercel&style=for-the-badge)](https://duo-streak-birthday.vercel.app/)
+
 **Duo Streak Birthday** is a React-based web application designed for [Duolingo](https://www.duolingo.com/) enthusiasts. It calculates and displays your future streak milestones, helping you stay motivated and plan for your next big "streak birthday".
 
 ## 🚀 Live Demo
